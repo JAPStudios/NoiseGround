@@ -1,0 +1,225 @@
+{
+  "AWSTemplateFormatVersion": "2010-09-09",
+  "Description": "NoiseGround creator profiles, likes and reports",
+  "Resources": {
+    "Follows": {
+      "Properties": {
+        "AttributeDefinitions": [
+          {
+            "AttributeName": "userId",
+            "AttributeType": "S"
+          },
+          {
+            "AttributeName": "creatorId",
+            "AttributeType": "S"
+          }
+        ],
+        "BillingMode": "PAY_PER_REQUEST",
+        "GlobalSecondaryIndexes": [
+          {
+            "IndexName": "CreatorFollowersIndex",
+            "KeySchema": [
+              {
+                "AttributeName": "creatorId",
+                "KeyType": "HASH"
+              },
+              {
+                "AttributeName": "userId",
+                "KeyType": "RANGE"
+              }
+            ],
+            "Projection": {
+              "ProjectionType": "ALL"
+            }
+          }
+        ],
+        "KeySchema": [
+          {
+            "AttributeName": "userId",
+            "KeyType": "HASH"
+          },
+          {
+            "AttributeName": "creatorId",
+            "KeyType": "RANGE"
+          }
+        ],
+        "TableName": "NoiseGroundFollows"
+      },
+      "Type": "AWS::DynamoDB::Table"
+    },
+    "Likes": {
+      "Properties": {
+        "AttributeDefinitions": [
+          {
+            "AttributeName": "userId",
+            "AttributeType": "S"
+          },
+          {
+            "AttributeName": "trackId",
+            "AttributeType": "S"
+          }
+        ],
+        "BillingMode": "PAY_PER_REQUEST",
+        "GlobalSecondaryIndexes": [
+          {
+            "IndexName": "TrackLikesIndex",
+            "KeySchema": [
+              {
+                "AttributeName": "trackId",
+                "KeyType": "HASH"
+              },
+              {
+                "AttributeName": "userId",
+                "KeyType": "RANGE"
+              }
+            ],
+            "Projection": {
+              "ProjectionType": "ALL"
+            }
+          }
+        ],
+        "KeySchema": [
+          {
+            "AttributeName": "userId",
+            "KeyType": "HASH"
+          },
+          {
+            "AttributeName": "trackId",
+            "KeyType": "RANGE"
+          }
+        ],
+        "TableName": "NoiseGroundLikes"
+      },
+      "Type": "AWS::DynamoDB::Table"
+    },
+    "PlaylistTracks": {
+      "Properties": {
+        "AttributeDefinitions": [
+          {
+            "AttributeName": "playlistId",
+            "AttributeType": "S"
+          },
+          {
+            "AttributeName": "trackId",
+            "AttributeType": "S"
+          }
+        ],
+        "BillingMode": "PAY_PER_REQUEST",
+        "KeySchema": [
+          {
+            "AttributeName": "playlistId",
+            "KeyType": "HASH"
+          },
+          {
+            "AttributeName": "trackId",
+            "KeyType": "RANGE"
+          }
+        ],
+        "TableName": "NoiseGroundPlaylistTracks"
+      },
+      "Type": "AWS::DynamoDB::Table"
+    },
+    "Playlists": {
+      "Properties": {
+        "AttributeDefinitions": [
+          {
+            "AttributeName": "playlistId",
+            "AttributeType": "S"
+          },
+          {
+            "AttributeName": "ownerId",
+            "AttributeType": "S"
+          },
+          {
+            "AttributeName": "createdAt",
+            "AttributeType": "S"
+          }
+        ],
+        "BillingMode": "PAY_PER_REQUEST",
+        "GlobalSecondaryIndexes": [
+          {
+            "IndexName": "OwnerIndex",
+            "KeySchema": [
+              {
+                "AttributeName": "ownerId",
+                "KeyType": "HASH"
+              },
+              {
+                "AttributeName": "createdAt",
+                "KeyType": "RANGE"
+              }
+            ],
+            "Projection": {
+              "ProjectionType": "ALL"
+            }
+          }
+        ],
+        "KeySchema": [
+          {
+            "AttributeName": "playlistId",
+            "KeyType": "HASH"
+          }
+        ],
+        "TableName": "NoiseGroundPlaylists"
+      },
+      "Type": "AWS::DynamoDB::Table"
+    },
+    "Profiles": {
+      "Properties": {
+        "AttributeDefinitions": [
+          {
+            "AttributeName": "userId",
+            "AttributeType": "S"
+          }
+        ],
+        "BillingMode": "PAY_PER_REQUEST",
+        "KeySchema": [
+          {
+            "AttributeName": "userId",
+            "KeyType": "HASH"
+          }
+        ],
+        "TableName": "NoiseGroundProfiles"
+      },
+      "Type": "AWS::DynamoDB::Table"
+    },
+    "Reports": {
+      "Properties": {
+        "AttributeDefinitions": [
+          {
+            "AttributeName": "reportId",
+            "AttributeType": "S"
+          }
+        ],
+        "BillingMode": "PAY_PER_REQUEST",
+        "KeySchema": [
+          {
+            "AttributeName": "reportId",
+            "KeyType": "HASH"
+          }
+        ],
+        "TableName": "NoiseGroundReports"
+      },
+      "Type": "AWS::DynamoDB::Table"
+    },
+    "Settings": {
+      "Properties": {
+        "AttributeDefinitions": [
+          {
+            "AttributeName": "settingKey",
+            "AttributeType": "S"
+          }
+        ],
+        "BillingMode": "PAY_PER_REQUEST",
+        "KeySchema": [
+          {
+            "AttributeName": "settingKey",
+            "KeyType": "HASH"
+          }
+        ],
+        "TableName": "NoiseGroundSettings"
+      },
+      "Type": "AWS::DynamoDB::Table"
+    }
+  }
+}
