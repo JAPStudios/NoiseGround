@@ -24,7 +24,7 @@
   "Resources": {
     "AdminGroup": {
       "Properties": {
-        "GroupName": "SilentGroundAdmins",
+        "GroupName": "NoiseGroundAdmins",
         "UserPoolId": {
           "Ref": "Pool"
         }
@@ -53,7 +53,7 @@
           ],
           "MaxAge": 600
         },
-        "Name": "SilentGroundApi",
+        "Name": "NoiseGroundApi",
         "ProtocolType": "HTTP"
       },
       "Type": "AWS::ApiGatewayV2::Api"
@@ -77,13 +77,13 @@
             "Fn::Sub": "https://cognito-idp.${AWS::Region}.amazonaws.com/${Pool}"
           }
         },
-        "Name": "SilentGroundCognitoJWT"
+        "Name": "NoiseGroundCognitoJWT"
       },
       "Type": "AWS::ApiGatewayV2::Authorizer"
     },
     "Client": {
       "Properties": {
-        "ClientName": "SilentGroundWeb",
+        "ClientName": "NoiseGroundWeb",
         "ExplicitAuthFlows": [
           "ALLOW_USER_SRP_AUTH",
           "ALLOW_REFRESH_TOKEN_AUTH"
