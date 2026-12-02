@@ -1,6 +1,6 @@
 {
   "AWSTemplateFormatVersion": "2010-09-09",
-  "Description": "NoiseGround API and member authentication",
+  "Description": "SilentGround API and member authentication",
   "Outputs": {
     "ApiUrl": {
       "Value": {
@@ -24,7 +24,7 @@
   "Resources": {
     "AdminGroup": {
       "Properties": {
-        "GroupName": "NoiseGroundAdmins",
+        "GroupName": "SilentGroundAdmins",
         "UserPoolId": {
           "Ref": "Pool"
         }
@@ -41,17 +41,19 @@
             "x-amz-content-sha256"
           ],
           "AllowMethods": [
-            "GET",
-            "POST",
             "DELETE",
-            "OPTIONS"
+            "GET",
+            "OPTIONS",
+            "POST",
+            "PUT"
           ],
           "AllowOrigins": [
+            "https://japbstudios.wixsite.com",
             "https://noise-ground-f45655ed.base44.app"
           ],
           "MaxAge": 600
         },
-        "Name": "NoiseGroundApi",
+        "Name": "SilentGroundApi",
         "ProtocolType": "HTTP"
       },
       "Type": "AWS::ApiGatewayV2::Api"
@@ -75,13 +77,13 @@
             "Fn::Sub": "https://cognito-idp.${AWS::Region}.amazonaws.com/${Pool}"
           }
         },
-        "Name": "NoiseGroundCognitoJWT"
+        "Name": "SilentGroundCognitoJWT"
       },
       "Type": "AWS::ApiGatewayV2::Authorizer"
     },
     "Client": {
       "Properties": {
-        "ClientName": "NoiseGroundWeb",
+        "ClientName": "SilentGroundWeb",
         "ExplicitAuthFlows": [
           "ALLOW_USER_SRP_AUTH",
           "ALLOW_REFRESH_TOKEN_AUTH"
