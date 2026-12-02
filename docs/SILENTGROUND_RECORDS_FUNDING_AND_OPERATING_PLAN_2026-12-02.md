@@ -6,37 +6,25 @@ Prepared: 2 December 2026
 
 SilentGround is the free open audio-sharing and listening service for creative people to publish songs, music, podcasts and other audio, and for listeners to hear that work without a subscription or advertising requirement.
 
-SilentGround Records is the label operation associated with SilentGround. It is intended to offer exclusive, time-limited recording and podcast agreements with direct creator payments, including guarantees in the thousands of dollars. No such guarantee should be offered as funded until the cash, payment schedule and rights obligations are covered by a signed financing or commissioning agreement.
+SilentGround Records is the label operation associated with SilentGround. It is intended to offer exclusive, time-limited recording and podcast agreements with direct creator payments, including guarantees in the thousands of dollars. No such guarantee should be promised until the cash, payment schedule and rights obligations are covered by funds actually available or a binding financing agreement.
 
 The catalogue and production slate supplied for this plan are:
 - Hollow Wood: the in-universe band from Creespyracies on MyOutlet.
 - Bloody Lovely: the band formed by the user's boyfriend and musically inclined friends.
 - Uno Momento: a light-entertainment podcast recording moments while its participants play Uno; audio on SilentGround and video on MyOutlet.
-- Natura Podcast: the digital audio release of Natura Broadcast.
-- Natura Broadcast: the public environmental radio programme from Beach Falls, Oregomarva, hosted by Jenny Ann Potter and Keeria A R Lambert.
+- Natura Broadcast: the public environmental radio programme from Beach Falls, Oregomarva, hosted by Jenny Ann Potter and Keeria A R Lambert. Natura Podcast is its digital audio publication, not a separate programme or separate production.
 - The Rainbow Podcast: a public political light-entertainment podcast hosted by queer individuals.
 - Jelly & Peanut Productions: commissions lyricists and musicians for television programmes released on MyOutlet. Those commissions require separate audiovisual and music synchronisation agreements.
 
-The financial plan must keep three uses of money separate:
-1. SilentGround platform development and operations: software engineering, cloud hosting, audio storage and delivery, security, accessibility, moderation, rights reporting and support.
-2. SilentGround Records: artist and podcast advances or guarantees, recording and production, mixing, mastering, artwork, metadata, legal review, release administration, royalty accounting and rights management.
-3. Defined public-interest productions: environmental programming, cultural and community audio, commissioned podcast episodes and other projects with identifiable public outcomes.
-
-A funder's award for one production is not unrestricted money for the other two activities. Track each award and contract against its permitted costs.
+For accounting purposes, track the costs of operating the single SilentGround service and its SilentGround Records label activity. These are functions of the same overall undertaking, not separate products or unrelated projects. Costs may include platform engineering and hosting; audio storage and delivery; security and moderation; label advances and guaranteed creator payments; recording, mixing and mastering; artwork and metadata; rights administration; release distribution; royalty accounting; and support. Track any restricted grant or contract against its actual permitted costs, without inventing separate programmes or treating one programme's audio and digital publication as separate productions.
 
 ## Funding strategy: what can actually pay
 
-### A. Paid production commissions — strongest route to upfront project cash
+### A. Paid contracts for work actually commissioned by a buyer
 
-Sell defined production services to organisations that need audio or video programming but do not operate a production team. The payer signs a production contract and pays a start fee or milestone instalments before the work is delivered. This is a service contract, not a donation, subscription or equity investment.
+Upfront contract income is possible when an identified broadcaster, producer, institution or other buyer independently wants a defined deliverable and signs a contract to pay for it. This is not a claim that the user's existing programmes are commissioned. A buyer could, for example, separately commission original music or lyrics from Jelly & Peanut Productions for a MyOutlet television programme, or contract SilentGround Records for a specified production service. The buyer, deliverable, fee, rights, payment schedule and acceptance terms must be real and documented before the income is counted.
 
-Potential deliverables include:
-- A commissioned environmental audio series produced by Natura Broadcast.
-- A commissioned public-interest podcast season, with episodes, transcripts and agreed distribution.
-- Original music, lyrics and soundtracks commissioned by television producers for MyOutlet.
-- Audio production, editing, mastering, accessibility transcripts and distribution packages for cultural institutions and public agencies.
-
-Every offer should specify the buyer, episode or track count, production scope, delivery dates, usage rights, revisions, credits, territory, term, payment milestones and cancellation terms. Do not start work against a promise of future reimbursement where there is no cash to cover production.
+Weather forecasts, political commentary, Natura Broadcast, Natura Podcast and The Rainbow Podcast are not automatically arts commissions or commissioned creative productions. Their existing editorial purpose and publication do not establish an external buyer or a commission. Do not build funding projections around a commission that has not been offered and agreed.
 
 ### B. MyOutlet music and programme licensing — direct commercial income
 
@@ -68,7 +56,7 @@ For every artist or podcast offer, calculate the full commitment before signing:
 
 CREATE serves Columbia, Greene and Schoharie Counties. Its 2027 programme offers grants of up to $5,000 annually across Community Projects, Individual Artist Commissions and Arts Education. Applications opened October 14, 2026; the deadline is January 28, 2027 at 5 p.m.; projects run January–December 2027. CREATE's resources page provides the application categories, guidelines, budget template, recorded seminar resources and a community-partner letter template.
 
-A focused Natura Broadcast environmental audio project, a defined podcast season or a specific artist commission may be a better fit than general platform development or an unrestricted SilentGround Records operating budget. The project must meet the selected category's applicant, residency, partner, expense and public-benefit rules. The public programme page does not establish that every applicant or every label expense is eligible. Read the 2027 guidelines before preparing an application and obtain a written answer from CREATE on any unclear eligibility or cost question. The required seminar has recorded resources; check the programme's instructions for how to access them.
+CREATE is an arts regrant programme, not general operating finance for SilentGround or SilentGround Records. Do not assume that weather forecasts, political commentary, a radio programme or a podcast qualifies merely because it is published on an audio service. An application would require a genuinely eligible arts activity and an eligible applicant under the selected category's actual guidelines. The programme's existence does not establish that platform engineering, ordinary editorial programming, label advances or guaranteed creator payments are eligible. Verify the precise category rules before treating CREATE as a funding source.
 
 Official pages:
 - https://www.createcouncil.org/grants/scr/
@@ -100,19 +88,19 @@ Check other vendors' nonprofit or startup programmes only after confirming the l
 ## Recommended sequence
 
 1. Establish the exact legal entity that signs contracts, receives grants and owns or licenses the SilentGround platform and SilentGround Records catalogue. Record its jurisdiction, legal form, tax status, registration evidence, bank account and authorised signatory. The names SilentGround and SilentGround Records are not by themselves proof of a registered legal entity or tax exemption.
-2. Submit one focused CREATE 2027 application if the selected production and applicant satisfy the actual category guidelines. The most natural candidate in the supplied slate is a defined Natura Broadcast environmental audio production, with public access and measurable deliverables. Do not budget the platform's general engineering or unfunded label guarantees into that grant.
-3. Prepare a paid-production offer for Natura Broadcast, podcast production and MyOutlet original music. Seek buyers who can sign a contract and pay an initial milestone before production begins.
+2. Treat CREATE only as a conditional possibility if a genuinely eligible arts project and applicant can be identified under its guidelines. Do not reclassify Natura Broadcast, weather forecasts, political commentary or existing podcasts as commissioned arts projects to fit a grant.
+3. Seek paid contracts only for deliverables an identified external buyer actually wants to commission. Jelly & Peanut Productions' original music and lyrics for MyOutlet are an example of work that could be separately commissioned; the existing podcasts and broadcasts are not assumed to be commissions.
 4. Prepare a separate SilentGround Records catalogue and release slate for distribution or licensing counterparties. Include only works with documented creator agreements and cleared rights. Request a written advance/minimum-guarantee proposal; do not count it until signed.
 5. Apply for AWS credits only if the legal operator meets the programme's nonprofit validation requirements. Use any credits solely to reduce eligible infrastructure costs.
 6. Build artist and podcast offers around the money actually secured. Each offer should show the guaranteed amount, payment dates, exclusivity scope, term, territory, release commitment, production budget, recoupment (if any), royalty accounting and rights reversion.
 
 ## Contract and accounting requirements
 
-Use separate agreements for recording artists/bands, podcast producers/hosts, and commissioned composers/musicians.
+Use agreements suited to each actual relationship: recording artists and bands; podcast hosts and producers; and composers or musicians hired for a specific MyOutlet production. Do not imply that a programme is commissioned unless an external commissioning party exists.
 
 A recording agreement should specify master ownership, composition ownership, recording budget, advance or guarantee, recoupment, royalty split, release commitment, exclusivity scope, territory, term, distribution rights, statements, audit rights, takedown, termination and rights reversion.
 
-A podcast agreement should specify episode count and format, production responsibilities, host/guest releases, ownership or licence of episode recordings, music and clip clearance, exclusivity, distribution window, editorial approvals, payment milestones, revenue share and termination.
+A podcast label agreement should specify episode count and format, production responsibilities, host/guest releases, ownership or licence of episode recordings, music and clip clearance, exclusivity, distribution window, editorial approvals, payment milestones, revenue share and termination. The same agreement can cover the programme and its digital audio publication; the formats do not automatically create separate projects.
 
 A MyOutlet commission should separately specify composition, master, synchronisation, audiovisual media, territory, term, credit, permitted edits, trailers, clips and reuse.
 
